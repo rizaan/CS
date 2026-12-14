@@ -1,6 +1,6 @@
 # CyberShelter CS — Rizaan Mohammed
 
-Scripts and deliverables from the CyberShelter Infosec Fresher-to-Track programme.
+Scripts and deliverables from the CyberShelter .
 Each week's work is added to this repository.
 
 ## Week 3 — Scripting, Automation & Version Control
@@ -30,3 +30,17 @@ Each week's work is added to this repository.
 | `github_user.py [user]` | Calls the GitHub REST API and prints 5 fields |
 
 All Bash scripts pass ShellCheck with zero warnings.
+
+# Rizaan Mohammed — CyberShelter
+
+Weeks 1–4 of the CyberShelter Career Foundation Programme.
+Start here: every deliverable below is linked.
+
+## Week 2 — Networking
+(same table: OSI map, subnetting, ARP/VLAN, DNS/DHCP, Wireshark .pcapng, nmap, test)
+
+## Week 3 — Scripting & Git
+(same table: Bash scripts, recon.sh, Python tools, Git workflow, API script, test)
+
+## Week 4 — Security Fundamentals
+(same table: principles + incidents, certificate + TLS, MFA, ATT&CK, track research, cloud, test)
